@@ -18,7 +18,7 @@ The application uses the following Android UI components:
 •	EditText: To enter appliance power rating, daily usage hours and number of days.
 •	Button: To initiate the energy consumption calculation.
 •	TextView: To display energy consumption and estimated electricity charges.
-•	LinearLayout: To arrange the user interface components.
+•	LinearLayout: To arrange the user interface components..
 •	ScrollView: To enable scrolling through the application interface.
 The electrical energy consumption is calculated using the formula:
 Energy Consumption (kWh) = (Power Rating (W) × Usage Hours per Day × Number of Days) / 1000
